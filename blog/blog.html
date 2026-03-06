@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paul Alavanza Blog</title>
+
+  <!-- Link External CSS -->
+  <link rel="Blog" href="./blog.css" />
+</head>
+
+<body>
+
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="container">
+
+    <!-- Header -->
+    <header class="site-header" id="home">
+      <h1 class="site-title">Paul Alavanza</h1>
+      <p class="site-tagline">
+        BSIT Student • Creative Learner • Future Web Developer
+      </p>
+
+      <!-- Navigation -->
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#posts">Posts</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Flex Layout -->
+    <div class="layout">
+
+      <!-- Main Blog Content -->
+      <main id="main" aria-labelledby="posts-title">
+        <section id="posts">
+          <h2 id="posts-title" class="section-title">Latest Posts</h2>
+
+          <div class="post-list">
+
+            <!-- Blog Post 1 -->
+            <article class="post">
+              <header>
+                <h2>My Journey as a BSIT Student</h2>
+                <p class="post-meta">
+                  <time datetime="2026-02-14">Feb 14, 2026</time> • 4 min read
+                </p>
+              </header>
+
+              <p>
+                I am currently studying Bachelor of Science in Information
+                Technology (BSIT) at Xavier University Ateneo de Cagayan.
+                Learning web development has been an exciting experience.
+              </p>
+
+              <footer class="post-footer">
+                <span class="chip">BSIT</span>
+                <span class="chip">Student Life</span>
+                <a href="#">Read more →</a>
+              </footer>
+            </article>
+
+            <!-- Blog Post 2 -->
+            <article class="post">
+              <header>
+                <h2>Hobbies That Inspire Me</h2>
+                <p class="post-meta">
+                  <time datetime="2026-02-10">Feb 10, 2026</time> • 3 min read
+                </p>
+              </header>
+
+              <p>
+                Outside of coding, I enjoy cooking, editing videos, gaming,
+                and photography. These hobbies help boost my creativity and
+                give me balance as a student.
+              </p>
+
+              <footer class="post-footer">
+                <span class="chip">Lifestyle</span>
+                <span class="chip">Creativity</span>
+                <a href="#">Read more →</a>
+              </footer>
+            </article>
+
+            <!-- Blog Post 3 -->
+            <article class="post">
+              <header>
+                <h2>Why I Love Learning Web Design</h2>
+                <p class="post-meta">
+                  <time datetime="2026-02-05">Feb 5, 2026</time> • 2 min read
+                </p>
+              </header>
+
+              <p>
+                Building layouts with semantic HTML and Flexbox teaches me how
+                websites are structured. I enjoy designing clean and responsive
+                pages that work on all devices.
+              </p>
+
+              <footer class="post-footer">
+                <span class="chip">Web Design</span>
+                <a href="#">Read more →</a>
+              </footer>
+            </article>
+
+          </div>
+        </section>
+      </main>
+
+      <!-- Sidebar -->
+      <aside class="sidebar" id="about">
+
+        <section class="widget">
+          <h3>About Me</h3>
+          <p>
+            Hi! I'm <strong>Paul Alavanza</strong>, a BSIT student at
+            <strong>Xavier University Ateneo de Cagayan</strong>.
+            I enjoy learning technology and creating modern web layouts.
+          </p>
+        </section>
+
+        <section class="widget">
+          <h3>Education</h3>
+          <ul>
+            <li>Xavier University Ateneo de Cagayan</li>
+            <li>Bachelor of Science in Information Technology (BSIT)</li>
+          </ul>
+        </section>
+
+        <section class="widget">
+          <h3>Hobbies</h3>
+          <ul>
+            <li>🍳 Cooking</li>
+            <li>🎬 Editing</li>
+            <li>🎮 Gaming</li>
+            <li>📷 Photography</li>
+          </ul>
+        </section>
+
+        <section class="widget">
+          <h3>Newsletter</h3>
+          <p>Subscribe to get updates when I share new posts.</p>
+
+          <form>
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="you@example.com" required />
+            <button type="submit">Subscribe</button>
+          </form>
+        </section>
+
+      </aside>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="contact">
+      <p>© 2026 Paul Alavanza | Personal Blog Portfolio</p>
+
+      <ul class="footer-links">
+        <li><a href="#">Archive</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </footer>
+
+  </div>
+
+</body>
+</html>

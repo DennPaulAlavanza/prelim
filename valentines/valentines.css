@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    transition: background 1s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+    position: relative;
+    max-width: 400px;
+    width: 90%;
+    z-index: 2;
+}
+
+/* START SCREEN GIFT */
+.gift-screen {
+    background: none;
+    box-shadow: none;
+    padding: 0;
+}
+
+.gift-btn {
+    font-size: 100px;
+    padding: 30px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.gift-btn:hover {
+    transform: scale(1.3) rotate(10deg);
+}
+
+h1 {
+    color: #ff4b7d;
+    font-size: 26px;
+}
+
+.buttons {
+    margin-top: 20px;
+    position: relative;
+    height: 100px;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    position: absolute;
+}
+
+#yesBtn {
+    background-color: #ff4b7d;
+    color: white;
+    left: 40px;
+}
+
+#noBtn {
+    background-color: #ddd;
+    color: #333;
+    right: 40px;
+}
+
+#message {
+    margin-top: 25px;
+    font-size: 18px;
+    min-height: 40px;
+}
+
+/* CONFETTI */
+.confetti {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    top: -10px;
+    animation: fall 3s linear forwards;
+    z-index: 1;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* FLOATING HEARTS */
+.heart {
+    position: fixed;
+    bottom: -20px;
+    font-size: 20px;
+    animation: floatUp 6s linear infinite;
+    opacity: 0.6;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}

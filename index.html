@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+  
+  
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paul Alavanza Blog</title>
+  
+<style>
+ 
+{
+   
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+   
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f7fb;
+  color: #222;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  color: #2563eb;
+}
+
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 10px;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.skip-link:focus {
+  left: 15px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+.site-header {
+  background: linear-gradient(to right, #2563eb, #1e40af);
+  padding: 40px 25px;
+  border-radius: 18px;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.site-title {
+  font-size: 2.3rem;
+  margin-bottom: 8px;
+}
+
+.site-tagline {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Child selector */
+
+.site-nav > ul {
+  margin-top: 20px;
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+/* Descendant selector */
+
+.site-nav ul li a {
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  font-weight: 500;
+}
+
+.site-nav a:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Flexbox layout */
+
+.layout {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+/* Child selector */
+
+.layout > main {
+  flex: 3;
+}
+
+/* Child selector */
+
+.layout > aside {
+  flex: 1;
+}
+
+.section-title {
+  font-size: 1.4rem;
+  margin-bottom: 18px;
+  color: #1e3a8a;
+}
+
+.post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.post {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.post:hover {
+  transform: translateY(-4px);
+}
+
+/* Adjacent sibling */
+
+.post h2 + .post-meta {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+/* General sibling */
+
+.post h2 ~ .post-footer {
+  margin-top: 12px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.chip {
+  background: #e0ecff;
+  color: #1e40af;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.widget {
+  background: white;
+  padding: 18px;
+  border-radius: 16px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+/* Descendant selector */
+
+.widget h3 {
+  margin-bottom: 10px;
+  color: #1e3a8a;
+}
+
+.widget ul {
+  padding-left: 18px;
+}
+
+input[type="email"] {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  width: 100%;
+  margin-top: 8px;
+}
+
+button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  background: #2563eb;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+.site-footer {
+  margin-top: 40px;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.footer-links {
+  margin-top: 12px;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+@media (max-width: 850px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .site-nav > ul {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+</style>
+
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  
+  
+  <div class="container">
+
+    <header class="site-header" id="home">
+      <h1 class="site-title">Paul's E-Portfolio</h1>
+      <p class="site-tagline">
+        BSIT Student • Creative Learner • Future Web Developer
+      </p>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="./id card/id card.html">ID CARD</a></li>
+          <li><a href="./valentines/valentines.html">VALENTINES</a></li>
+          <li><a href="./blog/blog.html">BLOG</a>
+          </li>
+       <li><a href="./schedule/schedule.html">SCHEDULE</a>
+          </li>
+        
+        </ul>
+      </nav>
+    </header>
+
+    <div class="layout">
+
+      <main id="main" aria-labelledby="posts-title">
+        <section id="posts">
+          <h2 id="posts-title" class="section-title">Latest Posts</h2>
+
+          <div class="post-list">
+
+            <article class="post">
+            
+              
+              <header>
+                <h2>My Journey as a BSIT Student</h2>
+                <p class="post-meta">
+                  <time datetime="2026-02-14">Feb 14, 2026</time> • 4 min read
+                </p>
+              </header>
+
+              <p>
+                I am currently studying Bachelor of Science in Information
+                Technology (BSIT) at Xavier University Ateneo de Cagayan.
+                Learning web development has been an exciting experience.
+          
+              </p>
+
+             
+              <footer class="post-footer">
+                <span class="chip">BSIT</span>
+                <span class="chip">Student Life</span>
+                <a href="#">Read more →</a>
+              </footer>
+            </article>
+
+            <article class="post">
+              <header>
+                <h2>Hobbies That Inspire Me</h2>
+                <p class="post-meta">
+                  <time datetime="2026-02-10">Feb 10, 2026</time> • 3 min read
+                </p>
+              </header>
+
+              <p>
+                
+                Outside of coding, I enjoy cooking, editing videos, gaming,
+                and photography. These hobbies help boost my creativity and
+                give me balance as a student.
+              </p>
+
+              <footer class="post-footer">
+                <span class="chip">Lifestyle</span>
+                <span class="chip">Creativity</span>
+                <a href="#">Read more →</a>
+              </footer>
+            </article>
+
+            <article class="post">
+              <header>
+                <h2>Why I Love Learning Web Design</h2>
+                <p class="post-meta">
+                  <time datetime="2026-02-05">Feb 5, 2026</time> • 2 min read
+                </p>
+              </header>
+
+              <p>
+                Building layouts with semantic HTML and Flexbox teaches me how
+                websites are structured. I enjoy designing clean and responsive
+                pages that work on all devices.
+              </p>
+
+              <footer class="post-footer">
+                <span class="chip">Web Design</span>
+                <a href="#">Read more →</a>
+              </footer>
+            </article>
+
+          </div>
+        </section>
+      </main>
+
+      <aside class="sidebar" id="about">
+
+        <section class="widget">
+          <h3>About Me</h3>
+          <p>
+            Hi! I'm <strong>Paul Alavanza</strong>, a BSIT student at
+            <strong>Xavier University Ateneo de Cagayan</strong>.
+            I enjoy learning technology and creating modern web layouts.
+          </p>
+        </section>
+
+        <section class="widget">
+          <h3>Education</h3>
+          <ul>
+            <li>Xavier University Ateneo de Cagayan</li>
+            <li>Bachelor of Science in Information Technology (BSIT)</li>
+          </ul>
+        </section>
+
+        <section class="widget">
+          <h3>Hobbies</h3>
+          <ul>
+           <li>🍳 Cooking</li>
+               <li>🎬 Editing</li>
+             <li>🎮 Gaming</li>
+             <li>📷 Photography</li>
+          
+          </ul>
+        </section>
+
+        <section class="widget">
+          <h3>Newsletter</h3>
+          <p>Subscribe to get updates when I share new posts.</p>
+
+          <form>
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="you@example.com" required />
+            <button type="submit">Subscribe</button>
+          </form>
+        </section>
+
+      </aside>
+
+    </div>
+
+    <footer class="site-footer" id="contact">
+      <p>© 2026 Paul Alavanza | Personal Blog Portfolio</p>
+
+      <p>
+        📧 Email:
+        <a href="mailto:alavanzadenn@gmail.com">alavanzadenn@gmail.com</a>
+      </p>
+
+      <p>
+        📱 Phone: 09556502201
+      </p>
+
+      <ul class="footer-links">
+        <li><a href="#">Archive</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </footer>
+
+  </div>
+
+</body>
+</html>
